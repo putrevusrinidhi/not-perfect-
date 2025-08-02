@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- HSBC Hexagon Logo -->
+  <polygon points="100,20 170,60 170,140 100,180 30,140 30,60" fill="#ffffff" />
+  <polygon points="100,20 170,60 100,100 30,60" fill="#db0011" />
+  <polygon points="170,60 170,140 100,180 100,100" fill="#db0011" />
+  <polygon points="100,100 100,180 30,140 30,60" fill="#db0011" />
+  <!-- Adding the center hexagon -->
+  <polygon points="100,60 130,80 130,120 100,140 70,120 70,80" fill="#ffffff" />
+</svg>
